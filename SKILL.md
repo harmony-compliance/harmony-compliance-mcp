@@ -5,7 +5,7 @@ description: Call the Harmony Compliance MCP gateway for rule-based UK, EU and g
 
 # Harmony Compliance
 
-Harmony Compliance is a hosted MCP gateway for 12 rule-based UK, EU and global compliance checks. Use it when a task needs a check against a published rule pack, or a signed receipt of that check.
+Harmony Compliance is a hosted MCP gateway for 34 rule-based UK, EU and global compliance tools. Use it when a task needs a check against a published rule pack, or a signed receipt of that check.
 
 Endpoint: `https://harmonycompliance.co.uk/mcp`
 

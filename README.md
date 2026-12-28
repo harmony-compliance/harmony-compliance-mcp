@@ -1,8 +1,10 @@
 # Harmony Compliance MCP
 
-One connection for AI agents and developer tools to the Harmony Compliance gateway: 12 rule-based UK, EU and global compliance checks, each able to return an Ed25519 signed receipt.
+One connection for AI agents and developer tools to the Harmony Compliance gateway: 34 rule-based UK, EU and global compliance tools, each able to return an Ed25519 signed receipt.
 
 Endpoint: `https://harmonycompliance.co.uk/mcp` (streamable HTTP, JSON-RPC 2.0)
+
+The gateway lists 27 MCP tools. Plain-English fixes for common error codes are at [harmonycompliance.co.uk/errors](https://harmonycompliance.co.uk/errors).
 
 This repository is a thin client only. It forwards MCP messages to the hosted gateway. It does not contain the compliance engines or rule packs.
 
@@ -30,10 +32,10 @@ Local stdio bridge, for clients that launch a command:
 npx -y @harmony-compliance/mcp
 ```
 
-The npm package is the intended install name. Until it is published, run the bridge from this repository:
+Or run the bridge straight from this repository:
 
 ```bash
-node bin/harmony-mcp.js
+npx -y github:harmony-compliance/harmony-compliance-mcp
 ```
 
 Optional: set `HARMONY_API_KEY` to send an All-Access key as `Authorization: Bearer`. Free sample calls do not need a key.
@@ -53,21 +55,21 @@ Optional: set `HARMONY_API_KEY` to send an All-Access key as `Authorization: Bea
 
 | Tool | What it does |
 | --- | --- |
-| `list_compliance_engines` | Lists the 12 engines, their URLs and tool names. |
+| `list_compliance_engines` | Lists the compliance engines, their URLs and tool names. |
 | `list_engine_tools` | Lists one engine's tools and input schemas. |
 | `call_engine_tool` | Runs one tool on one engine and returns that engine's result. |
 | `check_all_access_key` | Reports whether the key on the request is active. Does not use a credit. |
 
 Engine tools can also be called by their own name, or as `<engine-id>/<tool>`.
 
-## The 12 live tools
+## The standalone tools
 
 | Tool | Rule pack | Citation |
 | --- | --- | --- |
 | [CBAM Vault](https://cbam.harmonycompliance.co.uk/) | UK carbon border tax from 1 January 2027, including the £50,000 threshold | UK CBAM 2027 |
 | [PlatformXML](https://platform.harmonycompliance.co.uk/) | HMRC digital platform seller reporting | SI 2023/817 |
 | [BIK Batch](https://bik.harmonycompliance.co.uk/) | Mandatory payrolling of benefits in kind from April 2027 | HMRC BIK 2027 |
-| [AgentFuel](https://agentfuel.co.uk/) | UK VAT, including the VAT Margin Scheme, plus income tax, National Insurance, corporation tax, statutory pay and consumer rights | UK VAT Margin |
+| [Rights & Tax Desk](https://desk.harmonycompliance.co.uk/) | UK VAT, including the VAT Margin Scheme, plus income tax, National Insurance, corporation tax, statutory pay and consumer rights | UK VAT Margin |
 | [InvoiceXML](https://invoice.harmonycompliance.co.uk/) | European e-invoices, IBAN and VAT numbers | EN 16931 / Peppol BIS 3.0 |
 | [MedXML](https://med.harmonycompliance.co.uk/) | EUDAMED device records, UDI and SRN | EUDAMED GS1 GMN |
 | [SustainabilityXML](https://sustainability.harmonycompliance.co.uk/) | Sustainability reports and LEI checks | EU EUDR / ESRS |

@@ -23,7 +23,7 @@
   "homepage": "https://harmonycompliance.co.uk/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/PublicExpenseNavigator/harmony-compliance-mcp.git"
+    "url": "https://github.com/harmony-compliance/harmony-compliance-mcp.git"
   },
   "keywords": [
     "mcp",
