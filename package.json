@@ -1,0 +1,38 @@
+{
+  "name": "@harmony-compliance/mcp",
+  "version": "1.0.0",
+  "description": "Thin stdio-to-HTTP bridge from local MCP clients to the Harmony Compliance gateway at https://harmonycompliance.co.uk/mcp.",
+  "mcpName": "uk.co.harmonycompliance/hub",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "harmony-compliance-mcp": "bin/harmony-mcp.js"
+  },
+  "files": [
+    "bin",
+    "mcp.json",
+    "SKILL.md",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://harmonycompliance.co.uk/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PublicExpenseNavigator/harmony-compliance-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "compliance",
+    "hmrc",
+    "en16931",
+    "cbam"
+  ],
+  "author": "Harmony Compliance"
+}
