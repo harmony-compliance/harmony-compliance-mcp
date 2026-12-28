@@ -29,10 +29,10 @@ Remote MCP (Cursor, Claude Desktop, VS Code). Copy [`mcp.json`](mcp.json):
 Local stdio bridge, for clients that launch a command:
 
 ```bash
-npx -y github:harmony-compliance/harmony-compliance-mcp
+npx -y @harmony-compliance/mcp
 ```
 
-*(npm package `npx -y @harmony-compliance/mcp` — coming soon.)*
+*(Or straight from GitHub: `npx -y github:harmony-compliance/harmony-compliance-mcp`)*
 
 Optional: set `HARMONY_API_KEY` to send an All-Access key as `Authorization: Bearer`. Free sample calls do not need a key.
 
@@ -41,7 +41,7 @@ Optional: set `HARMONY_API_KEY` to send an All-Access key as `Authorization: Bea
   "mcpServers": {
     "harmony-compliance": {
       "command": "npx",
-      "args": ["-y", "github:harmony-compliance/harmony-compliance-mcp"]
+      "args": ["-y", "@harmony-compliance/mcp"]
     }
   }
 }
