@@ -2,9 +2,23 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "uk.co.harmonycompliance/hub",
   "title": "Harmony Compliance",
-  "description": "One MCP gateway for 34 rule-based UK, EU and global compliance tools with signed audit receipts.",
-  "version": "1.0.0",
+  "description": "One MCP gateway for 34 rule-based UK and EU statutory compliance checks, with signed audit receipts.",
+  "version": "1.0.1",
   "websiteUrl": "https://harmonycompliance.co.uk/",
+  "repository": {
+    "url": "https://github.com/harmony-compliance/harmony-compliance-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@harmony-compliance/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
