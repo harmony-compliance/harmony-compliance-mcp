@@ -121,6 +121,8 @@ These are automated rule-based pre-flight checks. They are not legal, tax or acc
 This server is listed on Glama: [harmony-compliance/harmony-compliance-mcp](https://glama.ai/mcp/servers/harmony-compliance/harmony-compliance-mcp).
 
 [![harmony-compliance/harmony-compliance-mcp MCP server](https://glama.ai/mcp/servers/harmony-compliance/harmony-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/harmony-compliance/harmony-compliance-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-harmony-compliance-harmony-compliance-mcp-d919d71e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-harmony-compliance-harmony-compliance-mcp-d919d71e)
+
 
 On that page you can browse the server's tools, check its quality score, and test the server online with MCP Inspector.
 
