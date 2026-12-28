@@ -29,31 +29,3 @@ async function forward(line) {
 let chain = Promise.resolve();
 rl.on("line", (line) => { if (line.trim()) chain = chain.then(() => forward(line.trim())); });
 rl.on("close", () => { chain.then(() => process.exit(0)); });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
