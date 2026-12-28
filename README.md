@@ -116,6 +116,14 @@ Browser checks on the tool pages run in the browser, so those files are not uplo
 
 These are automated rule-based pre-flight checks. They are not legal, tax or accounting advice.
 
+## Glama listing
+
+This server is listed on Glama: [harmony-compliance/harmony-compliance-mcp](https://glama.ai/mcp/servers/harmony-compliance/harmony-compliance-mcp).
+
+[![harmony-compliance/harmony-compliance-mcp MCP server](https://glama.ai/mcp/servers/harmony-compliance/harmony-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/harmony-compliance/harmony-compliance-mcp)
+
+On that page you can browse the server's tools, check its quality score, and test the server online with MCP Inspector.
+
 ## Contact
 
 [hello@harmonycompliance.co.uk](mailto:hello@harmonycompliance.co.uk) · [https://harmonycompliance.co.uk](https://harmonycompliance.co.uk)
