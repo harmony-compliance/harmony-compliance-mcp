@@ -1,7 +1,7 @@
 {
   "name": "@harmony-compliance/mcp",
-  "version": "1.0.0",
-  "description": "Thin stdio-to-HTTP bridge from local MCP clients to the Harmony Compliance gateway at https://harmonycompliance.co.uk/mcp.",
+  "version": "1.0.1",
+  "description": "Thin stdio-to-HTTP bridge to Harmony Compliance MCP: six tools to find, run and verify UK and EU compliance checks.",
   "mcpName": "uk.co.harmonycompliance/hub",
   "license": "MIT",
   "type": "module",

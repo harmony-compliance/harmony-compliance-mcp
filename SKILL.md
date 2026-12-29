@@ -5,7 +5,7 @@ description: Call the Harmony Compliance MCP gateway for rule-based UK, EU and g
 
 # Harmony Compliance
 
-Harmony Compliance is a hosted MCP gateway for 34 rule-based UK, EU and global compliance tools. Use it when a task needs a check against a published rule pack, or a signed receipt of that check.
+Harmony Compliance is a hosted MCP gateway for 64 compliance engines covering UK, EU and global rules. Use it when a task needs a check against a published rule pack, or a signed receipt of that check.
 
 Endpoint: `https://harmonycompliance.co.uk/mcp`
 
@@ -14,7 +14,7 @@ Endpoint: `https://harmonycompliance.co.uk/mcp`
 - UK CBAM 2027 scope and the £50,000 threshold (CBAM Vault)
 - HMRC digital platform seller reporting, SI 2023/817 (PlatformXML)
 - UK mandatory payrolling of benefits from April 2027 (BIK Batch)
-- UK VAT, including the VAT Margin Scheme, income tax, National Insurance, corporation tax and statutory pay (AgentFuel)
+- UK VAT, including the VAT Margin Scheme, income tax, National Insurance, corporation tax and statutory pay (Rights & Tax Desk)
 - EN 16931 and Peppol BIS Billing 3.0 e-invoices (InvoiceXML)
 - EUDAMED device records and GS1 GMN check characters (MedXML)
 - Sustainability reports and LEI checks (SustainabilityXML)
@@ -27,8 +27,11 @@ Endpoint: `https://harmonycompliance.co.uk/mcp`
 ## How to call it
 
 1. Connect to `https://harmonycompliance.co.uk/mcp`, or run `node bin/harmony-mcp.js` from this repository.
-2. Call `list_compliance_engines`, then `list_engine_tools` for the engine you need.
-3. Call `call_engine_tool` with `engine`, `tool` and `arguments`.
+2. Call `find_check` with a plain-English `task`, or browse with `list_checks` and an optional `area`. Read the selection guides to choose between similar checks.
+3. Call `describe_check` with the `check_id` to get the inputs, official rulebook and an example. Optionally call `get_template`.
+4. Call `run_check` with `check_id` and your `data`. Verify the result receipt with `verify_receipt`.
+
+Power users can connect to `https://harmonycompliance.co.uk/mcp/full` to list the 57 individual and gateway tools. Previous tool names remain callable by name on `/mcp`.
 
 Free sample calls do not need a key. Paid plans are £9 PAYG, £69/month Pro and £159/month Bureau. If a key is available, send it as `Authorization: Bearer` or set `HARMONY_API_KEY` for the local bridge.
 
