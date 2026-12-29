@@ -8,6 +8,10 @@
   "bin": {
     "harmony-compliance-mcp": "bin/harmony-mcp.js"
   },
+  "scripts": {
+    "build": "node --check bin/harmony-mcp.js",
+    "start": "node bin/harmony-mcp.js"
+  },
   "files": [
     "bin",
     "mcp.json",
